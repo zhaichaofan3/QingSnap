@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\QingSnap.ico</ApplicationIcon>
+    <AssemblyName>QingSnap.Editor</AssemblyName>
+    <RootNamespace>QingSnap</RootNamespace>
+    <Version>1.0.2</Version>
+    <Description>轻截 — 轻一点，截好每一刻。</Description>
+    <Company>QingSnap</Company>
+    <Product>轻截 QingSnap</Product>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>embedded</DebugType>
+    <DefaultItemExcludes>$(DefaultItemExcludes);artifacts\**;dist\**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,25 @@
+#include <windows.h>
+1 ICON "../Assets/Tray.ico"
+1 VERSIONINFO
+ FILEVERSION 1,0,2,0
+ PRODUCTVERSION 1,0,2,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404b0"
+  BEGIN
+   VALUE "CompanyName", "QingSnap"
+   VALUE "FileDescription", "轻截 · 轻量截图工具"
+   VALUE "FileVersion", "1.0.2"
+   VALUE "OriginalFilename", "QingSnap.exe"
+   VALUE "ProductName", "轻截 QingSnap"
+   VALUE "ProductVersion", "1.0.2"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END
