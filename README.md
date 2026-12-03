@@ -6,7 +6,13 @@
 
 ## 直接使用
 
-双击 `dist/轻截-安装包-1.0.2-x64.exe`，按中文向导安装。默认安装在当前用户的 `%LOCALAPPDATA%\Programs\QingSnap`，无需管理员权限，可选择桌面快捷方式和开机启动；在 Windows 的“已安装的应用”中可卸载。覆盖升级保留偏好设置，卸载保留设置和已保存的截图。
+普通用户请前往 [GitHub Releases](https://github.com/zhaichaofan3/QingSnap/releases/latest) 下载：
+
+- [安装包（推荐）](https://github.com/zhaichaofan3/QingSnap/releases/download/v1.0.2/QingSnap-Setup-1.0.2-x64.exe)：按中文向导安装，无需管理员权限。
+- [便携版 ZIP](https://github.com/zhaichaofan3/QingSnap/releases/download/v1.0.2/QingSnap-Portable-1.0.2-x64.zip)：解压后直接运行。
+- [安装包 SHA-256](https://github.com/zhaichaofan3/QingSnap/releases/download/v1.0.2/QingSnap-Setup-1.0.2-x64.exe.sha256)：用于校验下载完整性。
+
+双击安装包即可安装。默认安装在当前用户的 `%LOCALAPPDATA%\Programs\QingSnap`，无需管理员权限，可选择桌面快捷方式和开机启动；在 Windows 的“已安装的应用”中可卸载。覆盖升级保留偏好设置，卸载保留设置和已保存的截图。
 
 也可以解压 `dist/轻截-Windows-x64.zip`，双击其中的 `QingSnap.exe` 使用便携版，保留 `QingSnap.Editor.exe` 在同一个文件夹。两种版本都适用于 Windows 10/11 x64，包含 .NET 10 桌面运行环境。
 
