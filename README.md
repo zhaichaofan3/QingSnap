@@ -14,7 +14,7 @@
 
 双击安装包即可安装。默认安装在当前用户的 `%LOCALAPPDATA%\Programs\QingSnap`，无需管理员权限，可选择桌面快捷方式和开机启动；在 Windows 的“已安装的应用”中可卸载。覆盖升级保留偏好设置，卸载保留设置和已保存的截图。
 
-也可以解压 `dist/轻截-Windows-x64.zip`，双击其中的 `QingSnap.exe` 使用便携版，保留 `QingSnap.Editor.exe` 在同一个文件夹。两种版本都适用于 Windows 10/11 x64，包含 .NET 10 桌面运行环境。
+解压上面的便携版 ZIP，双击其中的 `QingSnap.exe` 使用便携版，并保留 `QingSnap.Editor.exe` 在同一个文件夹。两种版本都适用于 Windows 10/11 x64，包含 .NET 10 桌面运行环境。
 
 - 默认 Ctrl + 空格唤起；遇到占用会尝试 Ctrl + Shift + A，可录入 Ctrl、Alt、Shift、Win 组合键。系统保留的组合键无法强制抢占。
 - 托盘右键菜单：截图、工作台、偏好设置、图片文件夹、退出。单击图标也可打开工作台。
